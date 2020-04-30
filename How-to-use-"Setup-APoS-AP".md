@@ -73,7 +73,7 @@ In order to use the script, all you have to do is the following:
 
 ```python setup-apos.py config.json```
 
-Here is the output you should get if the AP is brand new out of the box:
+Here is what the output will look like if the AP is brand new out of the box:
 ```
 ** Setting up APoS AP
 
@@ -86,4 +86,19 @@ Survey-AP has been assigned to APoS site.		SITE ID=9ba73ebb-0547-450a-bda3-4b346
 5GHz   Radio Configured:				CHANNEL=48/20	TX-POWER=14
 
 ** Time to run: 6.4 sec
+```
+
+Here is what the output will look like if the AP is already assigned to the APoS site:
+```
+** Setting up APoS AP
+
+APoS-SemFio site already exist.				SITE ID=9ba73ebb-0547-450a-bda3-4b346dbf0837
+Survey-2.4 WLAN already exist.				WLAN ID=04adbca0-8e33-416b-bda3-b14c85e22a54
+Survey-5 WLAN already exist.				WLAN ID=0431bfdf-e1cc-4df5-9dfc-0bc45e7d62e4
+5c5b35cf06df AP has already be claimed to org.		ORG ID=22bfc07a-8591-432e-8825-92593049db0d
+Survey-AP AP is already assigned to site.		SITE ID=9ba73ebb-0547-450a-bda3-4b346dbf0837
+2.4GHz Radio Configured:				CHANNEL=1	TX-POWER=10
+5GHz   Radio Configured:				CHANNEL=157/40	TX-POWER=17
+
+** Time to run: 3.35 sec
 ```
