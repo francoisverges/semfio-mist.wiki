@@ -72,6 +72,16 @@ Make sure that you set the proper variables in this config.json file before runn
 
 
 
+## Installation
+Here is how to install the script to use it on your own machine:
+`git clone https://github.com/francoisverges/semfio-mist.git`
+
+Then you can navigate to the script directory:
+`cd semfio-mist/Setup-APoS-AP`
+
+
+
+
 ## Usage
 _Note: Before launching the script, make sure that the Access Point you want to configure is connected to the network and has internet connectivity_
 ![Mist AP](https://www.cleartosend.net/wp-content/uploads/2020/04/mistap.jpg)
