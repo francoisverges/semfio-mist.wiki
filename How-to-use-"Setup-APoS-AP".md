@@ -73,10 +73,10 @@ Make sure that you set the proper variables in this config.json file before runn
 
 
 ## Installation
-Here is how to install the script to use it on your own machine:
+Here is how to install the script to use it on your own machine:\newline
 `git clone https://github.com/francoisverges/semfio-mist.git`
 
-Then you can navigate to the script directory:
+Then you can navigate to the script directory:\newline
 `cd semfio-mist/Setup-APoS-AP`
 
 
