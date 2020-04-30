@@ -1,3 +1,9 @@
+## Prerequisites
+This script require you to have the following modules installed in your Python environment:
+* requests
+
+If the module is not installed, run the following command: `pip install requests`
+
 ## Configurations
 The `config.json` file is used to configure the following settings:
 * Your Mist API settings:
@@ -63,7 +69,7 @@ Here is an example:
 
 Make sure that you set the proper variables in this config.json file before running the script.
 
-***
+
 
 ## Usage
 _Note: Before launching the script, make sure that the Access Point you want to configure is connected to the network and has internet connectivity_
