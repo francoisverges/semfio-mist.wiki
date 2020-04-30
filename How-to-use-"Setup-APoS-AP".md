@@ -23,7 +23,8 @@ The `config.json` file is used to configure the following settings:
      * AP Claim Code (can be found at the back of the AP)
 
 Here is an example:
-`{
+``` json
+{
   "api": {
     "org_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
     "token": "ApUYc...hsO",
@@ -57,7 +58,8 @@ Here is an example:
     "name": "Survey-AP",
     "claim-code": "XXXXX-XXXXX-XXXX"
   }
-}`
+}
+```
 
 Make sure that you set the proper variables in this config.json file before running the script.
 
