@@ -2,7 +2,8 @@
 This script require you to have the following modules installed in your Python environment:
 * requests
 
-If the module is not installed, run the following command: `pip install requests`
+If the module is not installed, run the following command to install it: `pip install requests`
+
 
 ## Configurations
 The `config.json` file is used to configure the following settings:
