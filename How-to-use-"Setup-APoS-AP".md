@@ -72,7 +72,7 @@ Make sure that you set the proper variables in this config.json file before runn
 
 
 
-## Installation
+## Download From macOS Terminal
 Here is how to install the script to use it on your own machine:
 `git clone https://github.com/francoisverges/semfio-mist.git`
 
