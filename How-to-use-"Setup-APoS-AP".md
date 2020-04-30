@@ -70,5 +70,6 @@ _Note: Before launching the script, make sure that the Access Point you want to 
 ![Mist AP](https://www.cleartosend.net/wp-content/uploads/2020/04/mistap.jpg)
 
 In order to use the script, all you have to do is the following:
-`python setup-apos.py config.json`
+
+```python setup-apos.py config.json```
 
