@@ -2,7 +2,7 @@
 The `config.json` file is used to configure the following settings:
 * Your Mist API settings:
      * Organization ID 
-     * Token
+     * Mist API Token
 * Settings related to the new Mist Site created for the APoS survey:
      * Name
      * Timezone
