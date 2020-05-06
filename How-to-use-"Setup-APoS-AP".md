@@ -86,6 +86,8 @@ Then you can navigate to the script directory:
 _Note: Before launching the script, make sure that the Access Point you want to configure is connected to the network and has internet connectivity_
 ![Mist AP](https://www.cleartosend.net/wp-content/uploads/2020/04/mistap.jpg)
 
+_Note: take a look at this video that explains how to use this script: [https://youtu.be/nUr5kQOZbIE](https://youtu.be/nUr5kQOZbIE)_
+
 In order to use the script, all you have to do is the following:
 
 ```python setup-apos.py config.json```
