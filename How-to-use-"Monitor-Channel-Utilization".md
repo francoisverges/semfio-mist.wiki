@@ -34,3 +34,24 @@ Here is an example:
 Feel free to modify the `config-example.json` file and rename it to `config.json` and place it in the same directory as the script file.
 Make sure that you set the proper variables in this config.json file before running the script.
 
+
+## Usage
+In order to use the script, all you have to do is the following:
+
+```python monitor_channel_utilization.py```
+
+Here is an example of the output will be able to see:
+```
+** MONITORING CHANNEL UTILIZATION...
+
++--------------+---------+-----------+----------+---------+---------+--------+
+|   AP Name    | 2.4 Ch. | 2.4 Util. | 2.4 Clts |  5 Ch.  | 5 Util. | 5 Clts |
++--------------+---------+-----------+----------+---------+---------+--------+
+| SemFio-AP-02 |    1    |    20%    |    0     | 140(40) |    2%   |   0    |
+| SemFio-AP-04 |    11   |    29%    |    0     |  52(40) |    1%   |   0    |
++--------------+---------+-----------+----------+---------+---------+--------+
+
+** Time to run: 0.88 sec
+```
+
+The script will sort the AP by the 5GHz channel utilization placing the higher utilized channels at the top of the table.
