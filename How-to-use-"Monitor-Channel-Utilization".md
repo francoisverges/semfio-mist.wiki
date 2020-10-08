@@ -35,6 +35,14 @@ Feel free to modify the `config-example.json` file and rename it to `config.json
 Make sure that you set the proper variables in this config.json file before running the script.
 
 
+## Download From macOS Terminal
+Here is how to install the script to use it on your own machine:
+`git clone https://github.com/francoisverges/semfio-mist.git`
+
+Then you can navigate to the script directory:
+`cd semfio-mist/monitor_channel_utilization`
+
+
 ## Usage
 In order to use the script, all you have to do is the following:
 
