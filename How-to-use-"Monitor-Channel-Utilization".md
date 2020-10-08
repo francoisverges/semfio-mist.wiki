@@ -23,6 +23,7 @@ Here is an example:
 ``` json
 {
   "org_id": "<your-org-id>",
+  "token": "<your-mist-api-token>",
 
   "site": {
     "id": "<your-site-id>",
