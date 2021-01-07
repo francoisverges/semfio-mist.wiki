@@ -41,32 +41,11 @@ You will have to feed the script with a CSV file containing the details on the s
 It is important that this CSV file follows this format:
 ``` csv
 site_name,site_group,site_address,rf_template
-"Stade de France",Ligue_1,"93200 Saint-Denis, France", Stadium_FR
-"Rogers Centre",MLS,"1 Blue Jays Way, Toronto, ON M5V 1J1", Stadium_CA
-Maracana,CBF,"Av. Pres. Castelo Branco, Portão 3 - Maracanã, Rio de Janeiro - RJ, 20271-130, Brazil", Stadium_BR
-"Groupama Stadium",Ligue_1,"10 Avenue Simone Veil, 69150 Décines-Charpieu, France", Stadium_FR
-Velodrome,Ligue_1,"3 Boulevard Michelet, 13008 Marseille, France", Stadium_FR
-"Stade Pierre Mauroy",Ligue_1,"261 Boulevard de Tournai, 59650 Villeneuve-d'Ascq, France", Stadium_FR
-"Emirates Stadium",Premier_League,"Hornsey Rd, London N7 7AJ, United Kingdom",Stadium_UK
-"Stamford Bridge",Premier_League,"Fulham Rd, Fulham, London SW6 1HS, United Kingdom",Stadium_UK
-"Old Trafford",Premier_League,"Sir Matt Busby Way, Old Trafford, Stretford, Manchester M16 0RA, United Kingdom",Stadium_UK
-Anfield,Premier_League,"Anfield Rd, Anfield, Liverpool L4 0TH, United Kingdom",Stadium_UK
-"Camp Nou",Liga,"C. d'Arístides Maillol, 12, 08028 Barcelona, Spain",Stadium_SP
-"Santiago Bernabeu",Liga,"Av. de Concha Espina, 1, 28036 Madrid, Spain",Stadium_SP
-"Allianz Arena",Bundesliga,"Werner-Heisenberg-Allee 25, 80939 München, Germany",Stadium_GE
-"Signal Iduna Park",Bundesliga,"Strobelallee 50, 44139 Dortmund, Germany",Stadium_GE
-"Allianz Juventus Stadium",Serie_A,"Corso Gaetano Scirea, 50, 10151 Torino TO, Italy",Stadium_IT
-"San Siro",Serie_A,"Via Piccolomini, 5, 20151 Milan Italy",Stadium_IT
-"Luzhniki Stadium",Russian_Premier_League,"ul. Luzhniki, 24, Moscow, Russia, 119048",Stadium_RU
-"Stadio Olimpico",Serie_A,"Viale dei Gladiatori, 00135 Rome, Italy",Stadium_IT
-Olympiastadion,Bundesliga,"Olympischer Platz 3, 14053 Berlin, Germany",Stadium_GE
-"Metropolitano Stadium",Liga,"Av. Luis Aragones, 4, 28022 Madrid, Spain",Stadium_SP
-"Estádio da Luz",Primeira_Liga,"Av. Eusébio da Silva Ferreira, 1500-313 Lisboa, Portugal",Stadium_PT
-"Estádio do Dragão",Primeira_Liga,"Via Futebol Clube do Porto, 4350-415 Porto, Portugal",Stadium_PT
-"Matmut Atlantique",Ligue_1,"Cours Jules-Ladoumègue, 33300 Bordeaux, Gironde, France",Stadium_FR
-"Stade Gaston Gérard",Ligue_1,"Place Gaston Gérard, 21000 Dijon, France",Stadium_FR
-"Stade Louis II",Ligue_1,"7 Avenue des Castelans, 98000 Monaco",Stadium_FR
+HQ,Office,"<address>",office_CA
+Remote-CA,Remote,"<address>",remote_CA
+Remote-FR,Remote,"<address>",remote_FR
 ```
+You can find an example there: [example](https://github.com/francoisverges/semfio-mist/blob/master/Create-Mulitple-Sites/list-stadiums.csv)
 
 ## Download From macOS Terminal
 Here is how to install the script to use it on your own machine:
@@ -77,3 +56,64 @@ Then you can navigate to the script directory:
 
 
 ## Usage
+In order to use the script, all you have to do is the following:
+
+```python create-multiple-sites.py list-stadiums.csv```
+
+Here is what the output will look like if none of the sites have been created before:
+```
+** Creating sites from CSV...
+
+[2021-01-07 15:44:58 PST | INFO] Creating site:	Stade de France
+[2021-01-07 15:44:58 PST | INFO] Site already exists	ID:d01367b2-85aa-47c4-9d96-c5aabe2d1ef1
+[2021-01-07 15:44:59 PST | INFO] Creating site:	Rogers Centre
+[2021-01-07 15:44:59 PST | INFO] Site already exists	ID:04176b65-3ab1-4ddb-b1ac-404b4d443dbd
+[2021-01-07 15:45:01 PST | INFO] Creating site:	Maracana
+[2021-01-07 15:45:01 PST | INFO] Site already exists	ID:04174820-f9ac-473e-a327-8916432839ea
+[2021-01-07 15:45:02 PST | INFO] Creating site:	Groupama Stadium
+[2021-01-07 15:45:02 PST | INFO] Site already exists	ID:86955eaf-39ac-48ab-8f6c-d87f2bc91a4a
+[2021-01-07 15:45:03 PST | INFO] Creating site:	Velodrome
+[2021-01-07 15:45:03 PST | INFO] Site already exists	ID:11d0df1c-dcfe-4e19-8b46-47d9a26999bf
+[2021-01-07 15:45:04 PST | INFO] Creating site:	Stade Pierre Mauroy
+[2021-01-07 15:45:05 PST | INFO] Site already exists	ID:2d48ce30-d7f4-4c1c-8623-ed50bd29e2be
+[2021-01-07 15:45:06 PST | INFO] Creating site:	Emirates Stadium
+[2021-01-07 15:45:06 PST | INFO] Site already exists	ID:634fadef-9f40-46d0-94a7-d212630148c9
+[2021-01-07 15:45:07 PST | INFO] Creating site:	Stamford Bridge
+[2021-01-07 15:45:08 PST | INFO] Site already exists	ID:a7431e3d-ae18-4c5a-8472-8ae68df1cc04
+[2021-01-07 15:45:09 PST | INFO] Creating site:	Old Trafford
+[2021-01-07 15:45:09 PST | INFO] Site already exists	ID:a1e5ef4f-cdec-4810-a926-061348fc99cc
+[2021-01-07 15:45:10 PST | INFO] Creating site:	Anfield
+[2021-01-07 15:45:11 PST | INFO] Site already exists	ID:62eab857-40ad-4115-bb90-12424e6c334f
+[2021-01-07 15:45:12 PST | INFO] Creating site:	Camp Nou
+[2021-01-07 15:45:12 PST | INFO] Site already exists	ID:fba2761f-1045-4742-857b-9e3b600dda89
+[2021-01-07 15:45:13 PST | INFO] Creating site:	Santiago Bernabeu
+[2021-01-07 15:45:13 PST | INFO] Site already exists	ID:2e6d0a1b-a095-4ed3-802c-2f9281709b61
+[2021-01-07 15:45:15 PST | INFO] Creating site:	Allianz Arena
+[2021-01-07 15:45:15 PST | INFO] Site already exists	ID:34b2144b-b99b-470a-884f-fe68251d6b54
+[2021-01-07 15:45:16 PST | INFO] Creating site:	Signal Iduna Park
+[2021-01-07 15:45:16 PST | INFO] Site already exists	ID:72ad952c-9f0e-405e-99b6-a82a2686271d
+[2021-01-07 15:45:17 PST | INFO] Creating site:	Allianz Juventus Stadium
+[2021-01-07 15:45:18 PST | INFO] Site already exists	ID:86762e1e-9cb0-45e8-bd0a-f76db91a6a12
+[2021-01-07 15:45:19 PST | INFO] Creating site:	San Siro
+[2021-01-07 15:45:19 PST | INFO] Site already exists	ID:352ec347-4acf-4438-8acd-3d3bdffe5fbc
+[2021-01-07 15:45:20 PST | INFO] Creating site:	Luzhniki Stadium
+[2021-01-07 15:45:20 PST | INFO] Site already exists	ID:65e8d801-ffd8-4203-bbac-d484c951efcf
+[2021-01-07 15:45:22 PST | INFO] Creating site:	Stadio Olimpico
+[2021-01-07 15:45:22 PST | INFO] Site already exists	ID:98803e95-3af8-4e49-9f8e-f1d577876f55
+[2021-01-07 15:45:25 PST | INFO] Creating site:	Olympiastadion
+[2021-01-07 15:45:25 PST | INFO] Site already exists	ID:c8588e8f-361f-4b86-b06a-723a1b41f4ad
+[2021-01-07 15:45:26 PST | INFO] Creating site:	Metropolitano Stadium
+[2021-01-07 15:45:26 PST | INFO] Site already exists	ID:7074287d-8871-4d2d-b062-6575ddebbd06
+[2021-01-07 15:45:27 PST | INFO] Creating site:	Estádio da Luz
+[2021-01-07 15:45:28 PST | INFO] Site already exists	ID:41b83100-7ea5-4744-b85d-af91bb738f19
+[2021-01-07 15:45:28 PST | INFO] Creating site:	Estádio do Dragão
+[2021-01-07 15:45:29 PST | INFO] Site already exists	ID:41bad9f2-2dc7-4d3c-893e-480eee35f8f2
+[2021-01-07 15:45:30 PST | INFO] Creating site:	Matmut Atlantique
+[2021-01-07 15:45:30 PST | INFO] Site already exists	ID:5d5b6244-2739-4190-9774-f2af8a9d9492
+[2021-01-07 15:45:31 PST | INFO] Creating site:	Stade Gaston Gérard
+[2021-01-07 15:45:32 PST | INFO] Site already exists	ID:1cef6bba-ae22-476b-a002-e25752f1a3c1
+[2021-01-07 15:45:33 PST | INFO] Creating site:	Stade Louis II
+[2021-01-07 15:45:33 PST | INFO] Site already exists	ID:b27cff21-bf8d-4695-96ba-8cd4093c8755
+
+** Time to run: 37.91 sec
+```
