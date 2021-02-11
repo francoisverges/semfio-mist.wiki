@@ -6,4 +6,4 @@ Here, you will be able to learn how to use the following scripts:
  - [Monitor Channel Utilization](https://github.com/francoisverges/semfio-mist/wiki/How-to-use-%22Monitor-Channel-Utilization%22)
  - [Monitor Client RSSI](https://github.com/francoisverges/semfio-mist/wiki/How-to-use-%22Client-RSSI%22)
  - [AP Eth0 Stats](https://github.com/francoisverges/semfio-mist/wiki/How-to-use-%22AP-Eth0-Stats%22)
- - [Create Multiple Sites](https://github.com/francoisverges/semfio-mist/wiki/How-to-use-%22AP-Eth0-Stats%22)
+ - [Create Multiple Sites](https://github.com/francoisverges/semfio-mist/wiki/How-to-use-%22Create-Multiple-Sites%22)
